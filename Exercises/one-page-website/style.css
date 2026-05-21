@@ -1,0 +1,164 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+
+    background-color: #0f0f0f;
+    color: white;
+}
+
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 15px 40px;
+
+    background-color: black;
+
+    position: sticky;
+    top: 0;
+
+    z-index: 1000;
+}
+
+.logo {
+    color: red;
+}
+
+.links a {
+    color: white;
+
+    text-decoration: none;
+    margin-left: 20px;
+
+    transition: 0.3s;
+}
+
+.links a:hover {
+    color: red;
+}
+
+
+.hero {
+    height: 90vh;
+
+    background-image:
+    linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+    url("https://images.unsplash.com/photo-1506744038136-46273834b3fb");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+}
+
+.overlay h1 {
+    font-size: 60px;
+}
+
+.overlay p {
+    font-size: 20px;
+    width: 70%;
+    margin: auto;
+}
+
+
+.button {
+    display: inline-block;
+
+    margin-top: 20px;
+    padding: 14px 24px;
+
+    background-color: red;
+    color: white;
+
+    border-radius: 5px;
+    text-decoration: none;
+
+    transition: 0.3s;
+}
+
+.button:hover {
+    background-color: darkred;
+    transform: scale(1.05);
+}
+
+
+.card {
+    background-color: #1b1b1b;
+
+    margin: 30px;
+    padding: 30px;
+
+    border-radius: 12px;
+
+    box-shadow: 0 0 15px rgba(0,0,0,0.5);
+}
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    border: 1px solid gray;
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background-color: red;
+}
+
+/* Characters */
+.character-grid {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.character-card {
+    flex: 1;
+
+    background-color: #2a2a2a;
+
+    padding: 20px;
+    border-radius: 10px;
+
+    transition: 0.3s;
+}
+
+.character-card:hover {
+    transform: translateY(-5px);
+}
+
+
+blockquote {
+    background-color: #222;
+
+    padding: 20px;
+    border-left: 5px solid red;
+
+    margin-bottom: 20px;
+}
+
+
+footer {
+    background-color: black;
+
+    text-align: center;
+    padding: 20px;
+
+    margin-top: 40px;
+}
